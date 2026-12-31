@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Packborn</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Alegreya+Sans:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#000;color:#faedcc;color-scheme:dark;font:700 18px/1.4 "Alegreya Sans",system-ui,sans-serif;touch-action:none;-webkit-user-select:none;user-select:none}
+#canvas{position:fixed;inset:0;display:block;outline:none}
+#wait,#turn{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:20px;background:#8f2f38 repeating-linear-gradient(45deg,#0000 0 22px,#7b2830 22px 26px);border-block:22px solid;border-image:repeating-linear-gradient(90deg,#ffc845 0 14px,#b0862c 14px 28px) 22}
+h1{font:400 clamp(56px,13vw,104px)/1 "Jacquard 24",Georgia,serif;margin:0;color:#ffcb45;text-shadow:0 3px #1d1620,0 -3px #1d1620,3px 0 #1d1620,-3px 0 #1d1620}
+p{margin:0;max-width:34ch;background:#1d1620;padding:8px 14px}
+#bar{width:min(300px,70vw);height:18px;border:3px solid #ffcb45;background:#1d1620}
+#bar i{display:block;height:100%;width:0;background:#ffcb45}
+#go{font:inherit;font-size:24px;color:#faedcc;background:#1d1620;border:3px solid #ffcb45;min-height:56px;padding:6px 34px}
+#credits{font-size:14px;color:#faedcc;background:#1d1620;padding:4px 10px;max-width:none}
+#credits a{color:#ffcb45}
+#turn{display:none;z-index:2}
+#turn svg{width:110px;height:110px;fill:none;stroke:#ffcb45;stroke-width:5}
+[hidden]{display:none!important}
+@media (orientation:portrait) and (max-width:700px){#turn{display:grid}}
+</style></head><body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="wait"><h1>Packborn</h1><div id="bar"><i></i></div><p id="say">Loading…</p><button id="go" hidden>Play</button><div id="credits">Sounds: FluidR3 GM by Frank Wen (CC BY 3.0) and 0 A.D. by Wildfire Games (CC BY-SA 3.0). <a href="credits.txt" target="_blank" rel="noopener">All credits</a></div></div>
+<div id="turn"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="42" width="84" height="46" rx="8"/><path d="M30 28a28 28 0 0 1 42-2m2-14v16H58"/></svg><p>Turn your phone sideways to play. If the page doesn't turn, switch off the rotation lock in Control Centre.</p></div>
+<script src="index.js"></script>
+<script>{
+const $=i=>document.getElementById(i),say=t=>$('say').textContent=t;
+const missing=Engine.getMissingFeatures({threads:false});
+const engine=new Engine({args:[],canvasResizePolicy:2,executable:'index',experimentalVK:false,fileSizes:{'index.pck':10293556,'index.wasm':32196286},focusCanvas:true,gdextensionLibs:[],ensureCrossOriginIsolationHeaders:false,emscriptenPoolSize:8,godotPoolSize:4,serviceWorker:''});
+if(missing.length)say('This browser can\'t run the game: '+missing.join(', '));
+else engine.startGame({canvas:$('canvas'),onProgress:(now,all)=>{if(all>0){$('bar').firstChild.style.width=100*now/all+'%';say(`Loading: ${Math.round(100*now/all)}%`)}}})
+ .then(()=>{$('bar').hidden=true;$('go').hidden=false;say('This is a test version. Buying is free, the ads are pretend, and no real money is used.');$('go').addEventListener('click',()=>{$('wait').hidden=true;$('canvas').focus()})})
+ .catch(e=>{console.error(e);$('bar').hidden=true;say('The game could not start: '+(e.message||e))});
+}</script></body></html>

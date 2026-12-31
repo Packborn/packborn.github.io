@@ -1,0 +1,30 @@
+Where the sounds come from. Everything here may be used in games, also ones you
+sell. Two sources ask to be named, so keep this list with the game.
+
+MUST BE CREDITED
+- Instruments in the menu, Green Fields and boss music, and the drums, horns and big
+  bell in the rare, legendary, prestige and hero pack sounds, the voices, harp
+  and bell in "miracle" and "research", and the horns, voices and bells in the cries and
+  moves of Grimbold, Hilda, Mordrek and Malachar: FluidR3 GM soundfont by Frank
+  Wen, Creative Commons Attribution 3.0 (creativecommons.org/licenses/by/3.0),
+  from github.com/gleitz/midi-js-soundfonts. Arranged and mixed for this game.
+- From 0 A.D. by Wildfire Games (www.wildfiregames.com), Creative Commons
+  Attribution-ShareAlike 3.0 (creativecommons.org/licenses/by-sa/3.0): the voices in
+  death_1 to death_3, the elephant, the horses, and the blades, bows and lances of the
+  legendary and prestige men (the files that start with greatsword, champion, queen,
+  shogun, dragon, master_bow, horse_bow, horse_call, hussar, grand_master,
+  elephant and spartan), and some of the wood in catapult_1, catapult_2 and
+  big_hob_cry. Cut and mixed with other sounds for this game. These sound files may be
+  shared by anyone under that licence.
+
+THE TUNES (all far older than copyright)
+- Green Fields: La Quinte Estampie Real, France, 13th century
+- Main menu: Greensleeves, England, 16th century
+- Boss fights: the Dies irae chant, 13th century, with new parts
+
+NO CREDIT NEEDED
+- Made for this game: the other pack, reveal, coin, upgrade, victory and defeat sounds, and
+  the music for Frozen Fjord and Black Castle.
+- CC0 (public domain): Kenney (kenney.nl), Superpowers asset packs by Pixel-boy
+  and Sparklin Labs, and OpenGameArt and Freesound authors through the npm
+  package "game-sound-effects".
