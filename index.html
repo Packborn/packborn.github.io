@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Packborn</title>
+<meta name="claude:search" content="The website of Packborn, a medieval pixel-art roguelike strategy game for phones by Valdric Studios. Visitors open sample character packs, watch the trailer, see the three maps and their bosses, and find help with purchases, progress and contact details. Also called the Packborn home page or support page.">
+<meta name="description" content="Packborn is a medieval pixel-art roguelike strategy game. Open packs, build your army and beat the bosses.">
+<meta property="og:title" content="Packborn">
+<meta property="og:description" content="A medieval pixel-art roguelike strategy game. Coming soon to iPhone.">
+<meta property="og:image" content="https://packborn.github.io/banner.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"Jacquard 24";src:url(title.woff2);font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(text.woff2);font-weight:100 900;font-display:swap}
+:root{--ink:#1d1620;--red:#8f2f38;--deep:#6f2430;--gold:#ffcb45;--paper:#f6e7c4;--white:#fff6e2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{color-scheme:light;margin:0;background:var(--ink);color:var(--white);font:500 18px/1.5 "Alegreya Sans","Trebuchet MS",sans-serif;overflow-x:clip}
+img,.px{image-rendering:pixelated}
+h1,h2{font:400 clamp(44px,7vw,64px)/1 "Jacquard 24",serif;margin:0;color:var(--gold)}
+h3{font-size:24px;line-height:1.2;margin:0}
+p{margin:0}
+a{color:inherit;text-underline-offset:4px}
+.in{max-width:1160px;margin:auto;padding:0 20px}
+button,.go{font:800 20px/1 "Alegreya Sans",sans-serif;color:var(--white);background:var(--red);border:3px solid var(--gold);padding:14px 24px;min-height:52px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.go:hover{background:var(--deep)}
+:focus-visible{outline:4px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:relative;height:min(92vh,760px);min-height:560px;background:#6fb1dd url(green_fields.png) 50% 42%/auto 150%;overflow:hidden;text-align:center;color:var(--ink)}
+nav{display:flex;justify-content:flex-end;gap:8px;padding:12px 20px;position:relative;z-index:2}
+nav a{font-weight:800;text-decoration:none;background:var(--ink);color:var(--white);padding:10px 16px;min-height:44px}
+nav a:hover{background:var(--red)}
+.name{width:min(86vw,640px);margin:clamp(6px,4vh,44px) auto 0;display:block}
+.top p{display:inline-block;background:var(--ink);color:var(--white);padding:8px 18px;font-size:clamp(18px,2.4vw,24px);font-weight:800;line-height:1.3;margin:10px 16px 0}
+.top .soon{background:var(--gold);color:var(--ink);font-size:18px;margin-top:8px}
+.march{position:absolute;bottom:5%;width:min(94vw,680px);left:50%;transform:translateX(-50%);max-width:none}
+</style>
+<header class="top px">
+<nav><a href="#trailer">Trailer</a><a href="#maps">Maps</a><a href="#support">Support</a></nav>
+<h1 style="font-size:0"><img class="name" src="title.png" alt="Packborn"></h1>
+<p>A medieval roguelike strategy game</p><br>
+<p class="soon">Coming soon to iPhone</p>
+<img class="march" src="army.png" alt="A war elephant, a longbowman, two knights and a swordsman from the game">
+</header>
+
+<style>
+.packs{background:var(--red) repeating-linear-gradient(45deg,transparent 0 26px,#7b2831 26px 32px);padding:72px 0 80px;text-align:center;border-top:14px solid var(--gold);border-bottom:14px solid var(--gold)}
+.packs p{max-width:560px;margin:12px auto 30px;font-size:20px}
+#deal{display:grid;grid-template-columns:repeat(3,minmax(0,250px));justify-content:center;gap:clamp(8px,2vw,26px)}
+.pack{padding:0;height:clamp(230px,42vw,360px);width:100%;background:var(--deep);border:0;box-shadow:0 0 0 4px var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:transform .15s;overflow:hidden}
+button.pack{background:linear-gradient(var(--gold) 0 26px,#6b4a12 26px 30px,transparent 30px calc(100% - 30px),#6b4a12 calc(100% - 30px) calc(100% - 26px),var(--gold) calc(100% - 26px)),#a23742}
+button.pack:hover{transform:translateY(-6px)}
+.pack .crest{width:52%;max-width:126px}
+.man{background:var(--ink);box-shadow:0 0 0 4px var(--c);padding:10px;justify-content:flex-start;gap:4px;animation:pop .3s}
+@keyframes pop{from{transform:scale(.7);opacity:0}}
+.man i{width:min(100%,170px);aspect-ratio:1;background:url(men.png) calc(var(--i)*100%/23) 0/2400% 100%;flex:none;margin:10px 0 6px}
+.man b{font-size:clamp(17px,2.4vw,24px);line-height:1.1}
+.man em{font-style:normal;font-weight:800;color:var(--c);line-height:1.2}
+.man span{font-size:16px;line-height:1.3;margin-top:4px}
+#again{margin-top:30px}
+@media(max-width:560px){.man span{display:none}.man{justify-content:center}}
+</style>
+<section class="packs" id="packs"><div class="in">
+<h2>Open your packs</h2>
+<p>Win a battle and choose a pack. Tap one to see who you could find.</p>
+<div id="deal" aria-live="polite"></div>
+<button id="again">Deal three new packs</button>
+</div></section>
+
+<style>
+.film{background:var(--ink);padding:72px 0}
+.film video{display:block;width:100%;aspect-ratio:1280/590;margin-top:24px;background:#000;border:4px solid var(--gold)}
+</style>
+<section class="film" id="trailer"><div class="in">
+<h2>Watch the trailer</h2>
+<video controls playsinline preload="none" poster="trailer.jpg" src="trailer.mp4" aria-label="Packborn trailer, 28 seconds of the game"></video>
+</div></section>
+
+<style>
+.run{background:var(--paper);color:var(--ink);padding:72px 0}
+.run h2,.help h2{color:var(--red)}
+.run ol{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.run li{border-top:6px solid var(--red);padding-top:14px}
+.run h3{margin-bottom:6px}
+@media(max-width:860px){.run ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.run ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="run"><div class="in">
+<h2>How a run goes</h2>
+<ol>
+<li><h3>Build your army</h3><p>Collect over 100 characters. Combine three of the same rarity to get someone better.</p></li>
+<li><h3>Place your men</h3><p>Shields in front, archers behind. Men of the same team make each other stronger.</p></li>
+<li><h3>Watch the fight</h3><p>Your army charges by itself. Win gold and spend it on packs and upgrades.</p></li>
+<li><h3>Lose, learn, return</h3><p>When your lives are gone the run is over, but your research stays with you.</p></li>
+</ol></div></section>
+
+<style>
+.maps{background:var(--ink);padding:72px 0 0}
+.maps .in{padding-bottom:30px}
+.map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.map article{height:480px;background-size:auto 128%;background-position:50% 30%;position:relative;display:flex;flex-direction:column;justify-content:flex-end}
+.map img{position:absolute;left:50%;bottom:108px;height:236px;transform:translateX(-50%) scaleX(-1)}
+.map div{background:var(--ink);padding:16px 20px 22px;height:124px;position:relative}
+.map h3{color:var(--gold)}
+@media(max-width:760px){.map{grid-template-columns:minmax(0,1fr)}.map article{height:400px}.map div{height:108px}.map img{bottom:92px}}
+</style>
+<section class="maps" id="maps"><div class="in"><h2>Three maps to conquer</h2></div>
+<div class="map">
+<article class="px" style="background-image:url(green_fields.png)"><img src="gorrak.png" alt="Gorrak the Warlord"><div><h3>Green Fields</h3><p>Gorrak the Warlord can fight twice as fast for a while.</p></div></article>
+<article class="px" style="background-image:url(frozen_pass.png)"><img src="ymir.png" alt="Ymir the Frost Giant"><div><h3>Frozen Fjord</h3><p>Ymir the Frost Giant freezes men who stand close together.</p></div></article>
+<article class="px" style="background-image:url(black_castle.png)"><img src="malachar.png" alt="Malachar the Cursed King"><div><h3>Black Castle</h3><p>Malachar the Cursed King makes your fallen men fight for him.</p></div></article>
+</div></section>
+
+<style>
+.help{background:var(--paper);color:var(--ink);padding:72px 0}
+.help .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:48px}
+.mail{background:var(--red);color:var(--white);padding:24px;margin-top:24px}
+.mail a{font-size:clamp(19px,2.3vw,24px);font-weight:800;color:var(--gold);overflow-wrap:anywhere}
+.mail ul{padding-left:20px;margin:10px 0 0}
+dl{margin:0}
+dt{font-weight:800;font-size:22px;line-height:1.25}
+dd{margin:4px 0 22px}
+footer{padding:30px 0 40px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:860px){.help .in{grid-template-columns:minmax(0,1fr);gap:36px}}
+</style>
+<section class="help" id="support"><div class="in">
+<div><h2>Support</h2>
+<div class="mail"><p>Something wrong, or an idea for the game? Email us:</p>
+<a href="mailto:valdricstudios@gmail.com">valdricstudios@gmail.com</a>
+<p style="margin-top:16px">For a problem, please tell us:</p>
+<ul><li>which phone you have</li><li>what you were doing</li><li>what happened, with a screenshot if you can</li></ul></div></div>
+<dl>
+<dt>How do I get my purchases back on a new phone?</dt><dd>On the main menu, tap Heroes, then Restore purchases at the top right. Use the same Apple account you bought them with.</dd>
+<dt>How do I get a refund?</dt><dd>Apple handles all payments and refunds on iPhone. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</dd>
+<dt>Is my progress safe?</dt><dd>Your progress is saved on your phone. Deleting the game deletes it too, unless your phone has a backup.</dd>
+<dt>Do I need the internet?</dt><dd>No. You only need it for purchases and ads, such as watching a video to get a life back.</dd>
+<dt>Can I buy packs with real money?</dt><dd>No. Packs only cost gold you win in the game. The shop sells five heroes and an option to remove ads.</dd>
+<dt>I removed the ads. Why can I still watch a video?</dt><dd>Those videos are your choice. They give you an extra life when you have none left.</dd>
+</dl></div></section>
+
+<div class="in"><footer><span>Packborn is made by Valdric Studios in Australia.</span><a href="https://claude.ai/artifact/B7vw9vkj6HYisCtuxTFMJ7">Privacy policy</a></footer></div>
+
+<script>
+{
+const men=[{"n": "Archer", "d": "Shoots from far away. Keep him behind your fighters.", "r": 0, "h": 70, "a": 12},
+{"n": "Spearman", "d": "A good all-rounder with a longer reach.", "r": 0, "h": 110, "a": 14},
+{"n": "Peasant", "d": "Weak, but his fork reaches over a friend.", "r": 0, "h": 90, "a": 11},
+{"n": "Monk", "d": "A calm, sturdy man with a holy staff.", "r": 0, "h": 140, "a": 12},
+{"n": "Jester", "d": "Throws juggling balls very fast from a short distance.", "r": 0, "h": 60, "a": 9},
+{"n": "Baker", "d": "Not a fighter, but his rolling pin still hurts.", "r": 0, "h": 120, "a": 13},
+{"n": "Crossbowman", "d": "Slow, hard shots from a distance.", "r": 1, "h": 80, "a": 26},
+{"n": "Longbowman", "d": "Shoots further than almost anyone.", "r": 1, "h": 80, "a": 19},
+{"n": "Halberdier", "d": "Reaches over a friend and hits hard.", "r": 1, "h": 150, "a": 24},
+{"n": "Shield Bearer", "d": "Barely hurts anyone, but blocks 1 in 3 hits.", "r": 0, "h": 200, "a": 7},
+{"n": "Falconer", "d": "His falcon shoots fresh eggs from far away, very quickly.", "r": 1, "h": 90, "a": 15},
+{"n": "Knight", "d": "Heavy armour, good damage. Built for the front row.", "r": 2, "h": 240, "a": 24},
+{"n": "Templar", "d": "Holy knight with heavy armour. Blocks 1 in 3 hits.", "r": 2, "h": 280, "a": 16},
+{"n": "Samurai", "d": "Fast on his feet, with quick and deadly cuts.", "r": 2, "h": 190, "a": 26},
+{"n": "Ninja", "d": "Very fast. His first hit deals more than double damage.", "r": 1, "h": 130, "a": 16},
+{"n": "Shieldmaiden", "d": "A tough wall for your archers. Blocks 1 in 3 hits.", "r": 1, "h": 200, "a": 12},
+{"n": "King's Champion", "d": "The king's best man. Huge health, armour and damage.", "r": 3, "h": 420, "a": 42},
+{"n": "Shogun", "d": "Lightning fast cuts and strong armour.", "r": 3, "h": 320, "a": 40},
+{"n": "Dragon Knight", "d": "Burning swings hit everyone near the target.", "r": 3, "h": 265, "a": 48},
+{"n": "Warrior Queen", "d": "Mighty blows, and all men near her slowly heal.", "r": 3, "h": 330, "a": 60},
+{"n": "War Elephant", "d": "Enormous health. Tramples everyone near the target.", "r": 4, "h": 780, "a": 52},
+{"n": "Cannon", "d": "Very slow, but a huge blast hits everyone nearby.", "r": 4, "h": 300, "a": 130},
+{"n": "Catapult", "d": "Throws boulders that hit everyone near the target.", "r": 4, "h": 240, "a": 70},
+{"n": "Winged Hussar", "d": "The fastest rider. His first hit deals triple damage.", "r": 4, "h": 430, "a": 52}];
+const kinds=['Common','Uncommon','Rare','Legendary','Prestige'],colours=['#b9b3a9','#6fc46a','#6aa6f2','#f0b43c','#d978ff'],chance=[50,26,14,6,4];
+const deal=document.getElementById('deal');
+const pick=()=>{let n=Math.random()*100,r=0;while(n>chance[r]&&r<4)n-=chance[r++];const some=men.filter(m=>m.r===r);return some[Math.floor(Math.random()*some.length)]};
+const start=()=>{deal.innerHTML=[1,2,3].map(n=>`<button class="pack" aria-label="Open pack ${n}"><img class="crest" src="crest.png" alt=""></button>`).join('')};
+deal.addEventListener('click',e=>{const p=e.target.closest('button.pack');if(!p)return;const m=pick();
+p.outerHTML=`<div class="pack man" style="--c:${colours[m.r]};--i:${men.indexOf(m)}"><i class="px"></i><b>${m.n}</b><em>${kinds[m.r]}</em><span>${m.d}</span></div>`});
+document.getElementById('again').addEventListener('click',start);
+start();
+}
+</script>
+</body>
+</html>
