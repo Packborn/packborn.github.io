@@ -28,7 +28,7 @@ p{margin:0;max-width:34ch;background:#1d1620;padding:8px 14px}
 <script>{
 const $=i=>document.getElementById(i),say=t=>$('say').textContent=t;
 const missing=Engine.getMissingFeatures({threads:false});
-const engine=new Engine({args:[],canvasResizePolicy:2,executable:'index',experimentalVK:false,fileSizes:{'index.pck':10293620,'index.wasm':32196286},focusCanvas:true,gdextensionLibs:[],ensureCrossOriginIsolationHeaders:false,emscriptenPoolSize:8,godotPoolSize:4,serviceWorker:''});
+const engine=new Engine({args:[],canvasResizePolicy:2,executable:'index',experimentalVK:false,fileSizes:{'index.pck':10294212,'index.wasm':32196286},focusCanvas:true,gdextensionLibs:[],ensureCrossOriginIsolationHeaders:false,emscriptenPoolSize:8,godotPoolSize:4,serviceWorker:''});
 if(missing.length)say('This browser can\'t run the game: '+missing.join(', '));
 else engine.startGame({canvas:$('canvas'),onProgress:(now,all)=>{if(all>0){$('bar').firstChild.style.width=100*now/all+'%';say(`Loading: ${Math.round(100*now/all)}%`)}}})
  .then(()=>{$('bar').hidden=true;$('go').hidden=false;say('This is a test version. Buying is free, the ads are pretend, and no real money is used.');$('go').addEventListener('click',()=>{$('wait').hidden=true;$('canvas').focus()})})
